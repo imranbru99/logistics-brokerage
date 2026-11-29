@@ -243,5 +243,7 @@ Staff: tracking notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
